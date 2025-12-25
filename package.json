@@ -1,0 +1,25 @@
+{
+  "name": "pemrograman_berbasis_platform_sesi11",
+  "version": "1.0.0",
+  "description": "Authentication & Authorization dengan Express.js Middleware",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "express",
+    "authentication",
+    "authorization",
+    "middleware"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "body-parser": "^2.2.1",
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
